@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*report*.md
+!skills/**/report-template.md
+PLAN.md
+results/
+*sample*.md

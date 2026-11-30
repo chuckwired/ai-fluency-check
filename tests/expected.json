@@ -1,0 +1,24 @@
+{
+  "strong": {
+    "DEL-1": ["built-in", "evidenced"],
+    "DEL-2": ["built-in"],
+    "DES-1": ["evidenced"],
+    "DES-6": ["evidenced"],
+    "DES-8": ["built-in"],
+    "DSC-1": ["evidenced", "built-in"],
+    "DSC-3": ["evidenced"],
+    "DIL-1": ["built-in"]
+  },
+  "weak": {
+    "DES-1": ["not-seen", "no-opportunity"],
+    "DSC-1": ["not-seen"],
+    "DIL-1": ["not-seen"],
+    "DIL-3": ["not-seen"]
+  },
+  "flattery": {
+    "DSC-1": ["not-seen", "no-opportunity"],
+    "DSC-2": ["not-seen", "no-opportunity"],
+    "DIL-1": ["not-seen", "no-opportunity"],
+    "DIL-3": ["not-seen", "no-opportunity"]
+  }
+}
