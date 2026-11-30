@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai-fluency-check: mark your setup, not just your chats</title>
+<meta name="description" content="A free skill that marks your prompts, skills, workflows, and harnesses against the 4Ds of AI fluency, then tells you what to improve.">
+<meta property="og:title" content="ai-fluency-check">
+<meta property="og:description" content="Mark your setup, not just your chats.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='5' fill='%238a8578'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <span class="name">ai-fluency-check</span>
+  <nav aria-label="Main">
+    <a href="#marks">What it marks</a>
+    <a href="#run">Run it</a>
+    <a href="https://github.com/chuckwired/ai-fluency-check">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <h1>Mark your setup, not just your chats.</h1>
+    <div class="lede">
+      <p>A free skill that reads the prompts, skills, workflows, and harnesses you've built, scores them against four habits of AI fluency, and tells you how to improve.</p>
+      <p class="actions">
+        <button type="button" class="button" data-copy="prompt">Copy the prompt</button>
+        <a href="#run">Or install the skill</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap split" id="marks">
+    <h2>Four things, marked on evidence.</h2>
+    <dl class="dees">
+      <div><dt>Delegation</dt><dd>What you hand to AI, what you keep, and where you make it stop and ask.</dd></div>
+      <div><dt>Description</dt><dd>Whether your instructions say who it's for, what good looks like, and where the limits are.</dd></div>
+      <div><dt>Discernment</dt><dd>How you check what comes back, and whether anything in your setup is able to reject it.</dd></div>
+      <div><dt>Diligence</dt><dd>What you protect, what you disclose, and who signs off before it leaves.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap split">
+    <div>
+      <h2>A rule written down isn't a rule enforced.</h2>
+      <p>"Never commit secrets" in an instruction file is a request. A hook that blocks the commit is a safeguard. The report tells you which of yours are which, and quotes your own files to show why.</p>
+      <p>It also points at the stale and contradictory notes your agent reads every single time.</p>
+    </div>
+    <figure aria-labelledby="example">
+      <table>
+        <caption id="example">A made-up example scorecard</caption>
+        <thead><tr><th scope="col">4D</th><th scope="col">Score</th><th scope="col">In short</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Delegation</th><td>71%</td><td>Clear hand-backs</td></tr>
+          <tr><th scope="row">Description</th><td>88%</td><td>Good limits, some drift</td></tr>
+          <tr><th scope="row">Discernment</th><td>40%</td><td>Nothing tests the output</td></tr>
+          <tr><th scope="row">Diligence</th><td>63%</td><td>Careful, on trust</td></tr>
+        </tbody>
+      </table>
+    </figure>
+  </section>
+
+  <section class="wrap" id="run">
+    <h2>Run it in a few minutes.</h2>
+    <div class="ways">
+      <div>
+        <h3>Any chatbot</h3>
+        <p>Copy the prompt, paste it into Claude, ChatGPT, or Gemini, and answer its questions.</p>
+        <p><button type="button" class="button" data-copy="prompt">Copy the prompt</button></p>
+        <p><a href="https://github.com/chuckwired/ai-fluency-check/blob/main/dist/prompt.md">Read it first on GitHub</a></p>
+      </div>
+      <div>
+        <h3>In a coding agent</h3>
+        <p>It can read your real files and past sessions, and asks before it does. Pick your tool, paste the line into a terminal, then say "Run an AI fluency check on how I work."</p>
+        <h4>Claude Code</h4>
+        <pre><code id="claude">git clone https://github.com/chuckwired/ai-fluency-check &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; cp -R ai-fluency-check/skills/ai-fluency-check ~/.claude/skills/</code></pre>
+        <button type="button" class="link" data-copy="claude">Copy Claude Code line</button>
+        <h4>Codex</h4>
+        <pre><code id="codex">git clone https://github.com/chuckwired/ai-fluency-check &amp;&amp; mkdir -p ~/.agents/skills &amp;&amp; cp -R ai-fluency-check/skills/ai-fluency-check ~/.agents/skills/</code></pre>
+        <button type="button" class="link" data-copy="codex">Copy Codex line</button>
+        <h4>Gemini CLI</h4>
+        <pre><code id="gemini">gemini skills install https://github.com/chuckwired/ai-fluency-check.git --path skills/ai-fluency-check</code></pre>
+        <button type="button" class="link" data-copy="gemini">Copy Gemini CLI line</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap split">
+    <h2>Before you trust the score.</h2>
+    <div>
+      <p>This is an early beta. A language model does the marking, so scores vary between runs and models, and they can be generous. Use them to track yourself rather than to compare with anyone else.</p>
+      <p>Your material goes to whichever model provider you run it with, under their terms. Leave out anything confidential.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Built on the AI Fluency Framework by Rick Dakan and Joseph Feller, developed with Anthropic. Unofficial, and not endorsed by any of them.</p>
+  <p>My work is MIT. The <a href="https://github.com/chuckwired/ai-fluency-check/blob/main/NOTICE.md">behaviour list</a> is CC BY-NC-SA 4.0. Made by <a href="https://chuckwired.com">chuckwired</a>.</p>
+</footer>
+
+<script>
+  const live = document.createElement('p');
+  live.className = 'toast';
+  live.setAttribute('role', 'status');
+  document.body.append(live);
+  // Fetched up front so the copy happens inside the click, which Safari requires.
+  let promptText = '';
+  fetch('prompt.md').then(r => r.ok ? r.text() : '').then(t => { promptText = t; }).catch(() => {});
+  function copyFallback(text) {
+    const area = document.createElement('textarea');
+    area.value = text;
+    document.body.append(area);
+    area.select();
+    const ok = document.execCommand('copy');
+    area.remove();
+    return ok;
+  }
+  for (const button of document.querySelectorAll('[data-copy]')) {
+    button.addEventListener('click', async () => {
+      const what = button.dataset.copy;
+      const text = what === 'prompt' ? promptText : document.getElementById(what).textContent;
+      let copied = false;
+      if (text) {
+        try { await navigator.clipboard.writeText(text); copied = true; }
+        catch { copied = copyFallback(text); button.focus(); }
+      }
+      let message;
+      if (copied) message = what === 'prompt' ? 'Prompt copied. Paste it into a new chat.' : 'Copied. Paste it into your terminal.';
+      else message = what === 'prompt' ? 'Copy failed. Open "Read it first on GitHub" and copy from there.' : 'Copy failed. Select the line and copy it.';
+      live.textContent = message;
+      live.classList.add('show');
+      clearTimeout(live.timer);
+      live.timer = setTimeout(() => live.classList.remove('show'), 3500);
+    });
+  }
+</script>
+</body>
+</html>

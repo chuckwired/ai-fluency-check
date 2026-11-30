@@ -31,12 +31,13 @@ def main():
     ]
     prompt += [f"---\n\n_File: {p}_\n\n{(SKILL / p).read_text().strip()}" for p in PARTS]
     (DIST / "prompt.md").write_text("\n\n".join(prompt) + "\n")
+    (ROOT / "docs" / "prompt.md").write_text((DIST / "prompt.md").read_text())  # served by GitHub Pages
 
     with zipfile.ZipFile(DIST / f"{SKILL.name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(SKILL.rglob("*")):
             if f.is_file() and not f.name.startswith(".") and "__pycache__" not in f.parts:
                 z.write(f, f.relative_to(SKILL.parent))
-    print("built dist/prompt.md and dist/ai-fluency-check.zip")
+    print("built dist/prompt.md, docs/prompt.md and dist/ai-fluency-check.zip")
 
 
 if __name__ == "__main__":
