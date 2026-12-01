@@ -1,6 +1,6 @@
 # AI fluency: <verdict in under ten words>
 
-<date> · <what was looked at> · assessed by <model>
+<date> · <Fast check (best guess) or Deep check> · <what was looked at> · assessed by <model>
 
 | 4D | Score | | Assessed | In short |
 |---|---|---|---|---|

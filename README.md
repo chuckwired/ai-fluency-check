@@ -6,19 +6,29 @@ I wanted to know. Running this over the prompts, skills, workflows, and harnesse
 
 It marks you against the 4Ds (Delegation, Description, Discernment, and Diligence) from the AI Fluency Framework by Rick Dakan and Joseph Feller.
 
+**[See the page](https://chuckwired.github.io/ai-fluency-check/)**, which has a one-click copy of the prompt.
+
 ## Run it
 
-### The quickest way (any chatbot, nothing to install)
+There are two ways in.
+
+| | Fast | Deep |
+|---|---|---|
+| Where | Any chat app: Claude, ChatGPT, Gemini | A local agent: Claude Code, Codex, or Google's Antigravity (home of Gemini Neon, which I haven't tested) |
+| Looks at | A few chats you copy in, plus memory if your app has it and you say yes | Your actual files, plus past Claude Code and Codex sessions. Only what you give it access to |
+| You get | A best guess | A better-evidenced mark |
+
+### Fast (nothing to install)
 
 1. Open [dist/prompt.md](dist/prompt.md) and copy the whole thing.
 2. Paste it into a new chat in Claude, ChatGPT, Gemini, or whatever you use.
-3. Answer its questions, and paste in your prompts, instructions, or a few chats.
+3. Copy in a few chats (and any prompts or instructions), then answer its questions.
 
 That's it.
 
-### The better way (it can read your setup)
+### Deep (on your own machine)
 
-Install it as a skill in a coding agent and it can look at your actual files and past sessions (it asks first). Pick your tool and paste one line into your terminal.
+Install it as a skill in a coding agent. It asks before it reads anything, and your tool's permission settings are what actually hold it to that. Pick your tool and paste one line into your terminal.
 
 **Claude Code**
 
@@ -60,18 +70,24 @@ If you say yes, a small script samples what *you* typed, redacts common secrets,
 
 - **Claude Code:** works from your local sessions.
 - **Codex:** should work from local sessions, but I've only tested it on made-up files.
-- **claude.ai and ChatGPT:** request your data export and hand it `conversations.json` (also only tested on made-up files). The claude.ai skill can't see your history otherwise.
+- **claude.ai and ChatGPT:** request your data export and hand it `conversations.json` (also only tested on made-up files). Otherwise the claude.ai skill only sees what you paste, or what past-chat search turns up if you have it.
 - **Gemini:** not supported yet.
 
 Redaction is pattern matching, so it will miss things like names. Please do read the sample.
 
-## Before you trust the score
+## Use your own judgement
 
-Here's the honest bit.
+It's a free tool, so here's the honest bit. The marks come from a language model, so they'll vary between runs and models, and they can be generous. The scores are my own rough measure rather than part of the framework, so use them to track yourself rather than to compare with anyone else.
 
-This is an early beta. The marks come from a language model, so they'll vary between runs and models, and they can be generous. The scores are my own rough measure rather than part of the framework, so use them to track yourself rather than to compare with anyone else.
+You'll learn the most if you challenge it:
 
-The install lines follow each vendor's docs as of November 2026, and I haven't tried them all. Some Gemini users have moved to Antigravity CLI, where this is untested. If something breaks, open an issue.
+- Ask what a mark rests on.
+- Show it what it missed.
+- Argue where you disagree, with an example.
+- Ask a different model for a second opinion.
+- Try one change, then run it again.
+
+The install lines follow each vendor's docs as of November 2026, and I haven't tried them all. Antigravity is untested. If something breaks, open an issue.
 
 Your material goes to whichever model provider you run it with, under their terms. Leave out anything confidential.
 

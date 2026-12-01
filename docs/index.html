@@ -25,7 +25,8 @@
   <section class="wrap hero">
     <h1>Mark your setup, not just your chats.</h1>
     <div class="lede">
-      <p>A free skill that reads the prompts, skills, workflows, and harnesses you've built, scores them against four habits of AI fluency, and tells you how to improve.</p>
+      <p>A free skill that reads the prompts, skills, workflows, and harnesses you've built, scores them against the 4Ds of AI fluency, and tells you how to improve.</p>
+      <p class="source">Uses the <a href="https://aifluencyframework.org/">4D AI Fluency Framework</a> by professors Rick Dakan and Joseph Feller, developed with Anthropic.</p>
       <p class="actions">
         <button type="button" class="button" data-copy="prompt">Copy the prompt</button>
         <a href="#run">Or install the skill</a>
@@ -34,7 +35,11 @@
   </section>
 
   <section class="wrap split" id="marks">
-    <h2>Four things, marked on evidence.</h2>
+    <div>
+      <h2>Four things, marked on evidence.</h2>
+      <p>The four are the 4Ds from the <a href="https://aifluencyframework.org/">AI Fluency Framework</a>. Underneath them sit 24 behaviours, the set Anthropic's <a href="https://academy.claude.com/tutorials/the-ai-fluency-index">AI Fluency Index</a> draws on to study how people work with Claude.</p>
+      <p>The percentages are this tool's own measure, not part of the framework.</p>
+    </div>
     <dl class="dees">
       <div><dt>Delegation</dt><dd>What you hand to AI, what you keep, and where you make it stop and ask.</dd></div>
       <div><dt>Description</dt><dd>Whether your instructions say who it's for, what good looks like, and where the limits are.</dd></div>
@@ -67,14 +72,14 @@
     <h2>Run it in a few minutes.</h2>
     <div class="ways">
       <div>
-        <h3>Any chatbot</h3>
-        <p>Copy the prompt, paste it into Claude, ChatGPT, or Gemini, and answer its questions.</p>
+        <h3>Fast <span>in any chat</span></h3>
+        <p>A best guess. Copy the prompt into Claude, ChatGPT, or Gemini, copy in a few chats, and answer its questions.</p>
         <p><button type="button" class="button" data-copy="prompt">Copy the prompt</button></p>
         <p><a href="https://github.com/chuckwired/ai-fluency-check/blob/main/dist/prompt.md">Read it first on GitHub</a></p>
       </div>
       <div>
-        <h3>In a coding agent</h3>
-        <p>It can read your real files and past sessions, and asks before it does. Pick your tool, paste the line into a terminal, then say "Run an AI fluency check on how I work."</p>
+        <h3>Deep <span>on your machine</span></h3>
+        <p>A better-evidenced mark from your real files, in Claude Code, Codex, or Gemini CLI, plus past sessions from Claude Code and Codex. It asks first and looks only at what you give it access to. Pick your tool, paste the line into a terminal, then say "Run an AI fluency check on how I work."</p>
         <h4>Claude Code</h4>
         <pre><code id="claude">git clone https://github.com/chuckwired/ai-fluency-check &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; cp -R ai-fluency-check/skills/ai-fluency-check ~/.claude/skills/</code></pre>
         <button type="button" class="link" data-copy="claude">Copy Claude Code line</button>
@@ -84,14 +89,16 @@
         <h4>Gemini CLI</h4>
         <pre><code id="gemini">gemini skills install https://github.com/chuckwired/ai-fluency-check.git --path skills/ai-fluency-check</code></pre>
         <button type="button" class="link" data-copy="gemini">Copy Gemini CLI line</button>
+        <p class="note">Google's Antigravity, home of Gemini Neon, should be able to run it too, but I haven't tested it.</p>
       </div>
     </div>
   </section>
 
   <section class="wrap split">
-    <h2>Before you trust the score.</h2>
+    <h2>Use your own judgement.</h2>
     <div>
-      <p>This is an early beta. A language model does the marking, so scores vary between runs and models, and they can be generous. Use them to track yourself rather than to compare with anyone else.</p>
+      <p>It's a free tool. A language model does the marking, so scores vary between runs and models, and they can be generous. Use them to track yourself rather than to compare with anyone else.</p>
+      <p>Challenge it, and you'll learn more. Ask what a mark rests on, show it what it missed, argue where you disagree, then try one change and run it again.</p>
       <p>Your material goes to whichever model provider you run it with, under their terms. Leave out anything confidential.</p>
     </div>
   </section>

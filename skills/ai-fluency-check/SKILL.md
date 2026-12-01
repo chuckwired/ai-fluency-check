@@ -12,6 +12,13 @@ Read `references/behaviours.md` before assessing. It holds the 24 behaviours and
 
 ## 1. Agree what to look at
 
+Say first which of two checks you can run:
+
+- **Fast** (a chat app, no access to their files): a best guess from a few chats they copy in, anything they paste, and a short interview. If you have memory or past-chat search, ask before using it.
+- **Deep** (an agent on their own machine, such as Claude Code or Codex): reads their real setup and past sessions, and only what they give you access to.
+
+If you could run Deep, let them choose Fast instead. In Fast, ask for 3 to 5 chats and keep the interview short.
+
 Tell the person briefly what you can assess from, and let them choose any mix:
 
 1. **Things they built:** system prompts, instruction files, skills, agent definitions, hooks, permission settings, workflow scripts, evals.
@@ -39,7 +46,7 @@ Offer this, and run it only on a yes. If you can run Python, use `scripts/sample
 4. Ask them to read the sample and delete anything they do not want you to see. Open it only after they say so.
 5. Delete the sample when the report is done, if they want.
 
-Redaction is pattern matching and will miss things. Without Python, use your own history or memory tools if you have them, or ask for pasted chats, and say how the chats were chosen. The sample holds only their side, so note when you cannot tell what they were replying to.
+Redaction is pattern matching and will miss things. Without Python, ask for pasted chats, or use your own memory or past-chat search if you have it and they agree, and say how the chats were chosen. A remembered summary is a lead to ask about, not evidence: only their actual words can be quoted. The sample holds only their side, so note when you cannot tell what they were replying to.
 
 ## 3. Mark each behaviour
 
@@ -91,7 +98,7 @@ Follow `assets/report-template.md`. The scorecard comes first and fits on one sc
 - For every dimension, give what works and what to improve, with a concrete change: a rewritten prompt, a rule, a hook, a test, or a habit.
 - If you found a live risk (an exposed secret, no backup), add one line to the scorecard and detail it under "Fix soon". Verify what you safely can and say what you did not.
 - If the person says they already know of a risk and accept it, drop it and do not mark them down for it.
-- State what you could not see.
+- Say whether this was a Fast or Deep check, and what you could not see. Call a Fast check a best guess.
 - If they ask how they compare with others, explain that there is no valid benchmark.
 - You may be assessing prompts that a model like you helped write, or that you would find congenial. Say so if relevant, and suggest a second opinion from a different model.
 
